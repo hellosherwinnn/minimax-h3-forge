@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium-wide tabletop shot frames a small red wind-up robot standing on a wooden desk beside a sunlit window. The camera tracks right with small amplitude at slow speed as the robot takes four clear mechanical steps from left to right, pauses near a ceramic mug, turns its head toward the camera, and raises one metal hand in a brief wave. Soft morning light and the robot's shadow move naturally across the desk; the single continuous shot ends at 5.17 seconds with the robot holding the wave.
+
+overall_soundscape: Quiet morning room tone with faint birds outside the window. Each step produces a distinct metal click, followed by a short gear whirr as the robot turns and raises its hand.
+
+non_diegetic_music: N/A

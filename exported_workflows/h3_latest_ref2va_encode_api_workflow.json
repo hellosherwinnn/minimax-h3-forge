@@ -1,0 +1,94 @@
+{
+  "1": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "2": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "evil_bunny_lost_15s_last_frame.png"
+    }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "evil_bunny_front.png"
+    }
+  },
+  "6": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "evil_bunny_right_side.png"
+    }
+  },
+  "7": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "evil_bunny_back.png"
+    }
+  },
+  "8": {
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "inputs": {
+      "clip": [
+        "1",
+        0
+      ],
+      "vae": [
+        "2",
+        0
+      ],
+      "audio_vae": [
+        "3",
+        0
+      ],
+      "prompt": "integrated_multimodal_description: <Picture 1> is the exact ending frame of the previous scene. Continue from the same scene in <Picture 1>: the same evil bunny is sitting under the large tree, the squirrel is beside the bunny, and small mushrooms are around them. Keep the same camera feeling, same warm watercolor picture-book style, same post-rain forest, same gentle mood, and same character placement as much as possible.\n\n<Picture 2>, <Picture 3>, and <Picture 4> are exact character references for the same bunny. Keep the round cream-white body, long bunny ears, peach-pink scarf, cute small shark-like teeth, dark round eyes, blush cheeks, soft brown hand-drawn outline, and warm watercolor picture-book style. Do not redesign the bunny and do not create a different bunny.\n\n15-second next scene after the previous ending frame. Emotion arc: quiet, curious, drawn forward, then actively moving on. Visual focus: post-rain forest, wet reflections, soft glimmers of light, gentle breathing atmosphere. No normal spoken language, only very soft baby-like sounds such as \"en\", \"oh\", and \"ah\".\n\nShot 1, 0-4 seconds: Continue directly from <Picture 1>. The rain slowly fades. Water drops fall one by one from the leaves above the same tree. The same evil bunny is still sitting under the tree with the squirrel nearby and mushrooms around the feet. The bunny raises the head and sees a very pale beam of light entering through a gap in the clouds. A drop of water falls from a leaf tip and lands on the bunny's nose. The bunny blinks gently: \"en?\" The bunny reaches out a tiny paw to catch the next raindrop.\n\nShot 2, 4-8 seconds: The camera follows the bunny's gaze without changing the scene abruptly. Post-rain grass leaves are covered with water droplets. Far away, a few tiny fireflies slowly begin to glow between the bushes: one, then two, then three. Warm yellow little light dots drift softly through the wet forest. The bunny's ears slowly rise. The bunny softly says: \"oh...\" The bunny stands up from the same spot under the tree. The little squirrel beside the bunny also raises its head.\n\nShot 3, 8-12 seconds: Several fireflies slowly fly toward the small path ahead. The bunny waits for a moment, then turns back to look at the little mushrooms under the tree. The mushrooms are shiny from the rain and gently sway in place. The bunny gives a tiny smile with the same cute little teeth, lifts a short paw, and gently waves to the mushrooms: \"ah~\" Then the bunny turns around and takes one step toward the fireflies.\n\nShot 4, 12-15 seconds: Low rear tracking shot from behind the bunny. The wet path reflects tiny broken lights. The same evil bunny walks deeper into the forest, with the little squirrel walking beside the bunny. Ahead, the fireflies look like a small string of lights, appearing and disappearing softly. After a few steps, the bunny trots two tiny steps. The peach-pink scarf lifts gently in the air. The camera stays in place and watches the bunny's back move farther away. In the final second, through the trees ahead, a warmer and brighter light appears faintly beyond the forest. Cut to black.\n\noverall_soundscape: Quiet post-rain forest ambience, tiny drops falling from leaves, soft wet footsteps, very gentle squirrel movement, faint firefly shimmer, and soft baby-like sounds: \"en\", \"oh\", \"ah\". Keep the sound natural, quiet, and healing.\n\nnon_diegetic_music: Very gentle warm fairy-tale background music with sparse notes and soft ambience. It starts quiet after the rain, becomes slightly curious when the fireflies appear, then gently lifts as the bunny starts walking forward.",
+      "width": 512,
+      "height": 288,
+      "length": 362,
+      "ref_image_size": "max",
+      "ref_images.ref_image_0": [
+        "4",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "5",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "6",
+        0
+      ],
+      "ref_images.ref_image_3": [
+        "7",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveH3Conditioning",
+    "inputs": {
+      "conditioning": [
+        "8",
+        0
+      ],
+      "path": "Z:\\ajie-h3-5s-smoke\\TASK_ID\\input\\conditioning.pt"
+    }
+  }
+}

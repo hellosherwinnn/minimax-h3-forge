@@ -1,0 +1,15 @@
+integrated_multimodal_description: <Picture 1>, <Picture 2>, and <Picture 3> are exact character references for the same bunny. Generate the same evil bunny from the reference pictures. Keep the round cream-white body, long upright ears, peach-pink scarf, cute small shark-like teeth, dark round eyes, blush cheeks, soft brown hand-drawn outline, and warm watercolor picture-book style. Do not redesign the bunny and do not create a different bunny.
+
+15-second healing picture-book short film. Overall feeling: quiet, natural, gentle, and healing. No exaggerated acting. No normal spoken language, only very soft baby-like sounds such as "wu", "en", "ah", and "oh".
+
+Shot 1, 0-4 seconds: A forest path. The same evil bunny slowly walks forward alone, takes a few small steps, then stops. The bunny looks left, then right, and realizes the forest around them is unfamiliar. The long ears slowly droop. The bunny lowers the head and quietly makes a tiny "wu..." sound. The camera slowly moves closer.
+
+Shot 2, 4-8 seconds: The bunny sits under a large tree, hugging the knees and quietly sniffling. A small squirrel comes out from behind a nearby tree root. The squirrel does not act dramatically; it simply stops beside the bunny, watches for a moment, then gently leans against the bunny's leg. The bunny notices it and slowly raises the head: "en...?" At the same time, a few small mushrooms quietly emerge from the damp soil nearby. The mushrooms stay rooted in place and gently sway; one soft mushroom cap touches the bunny's tiny foot.
+
+Shot 3, 8-12 seconds: Light rain begins. Raindrops fall on leaves and mushrooms. The mushrooms become a little more lively in the rain and gently sway back and forth. The bunny instinctively shrinks the body a little. Then the bunny notices that they are already sitting under the thick canopy of the large tree. Most of the rain is blocked by the leaves, and only a few drops fall in front of the bunny. The bunny looks up at the leaves and softly says: "oh..."
+
+Shot 4, 12-15 seconds: The bunny looks down at the squirrel leaning nearby, then at the mushrooms swaying by the feet. The wronged expression slowly fades. The corners of the mouth lift, revealing the same signature cute little teeth. The bunny softly says: "ah~" and gently leans against the tree trunk. The squirrel sits close beside the bunny. The camera slowly pulls back. Rain continues in the forest, but under the tree the evil bunny is no longer afraid.
+
+overall_soundscape: Quiet forest ambience, soft footsteps, tiny sniffles, gentle squirrel movement, mushrooms quietly emerging from damp soil, light rain on leaves, and very soft baby-like sounds: "wu", "en", "ah", "oh". Keep everything calm and natural.
+
+non_diegetic_music: Very gentle warm fairy-tale background music, soft and sparse. The music should feel quiet and healing, with a small emotional lift near the end when the bunny feels safe.

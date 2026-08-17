@@ -1,0 +1,17 @@
+integrated_multimodal_description: <Picture 1> is the exact character reference. Generate the same bunny from <Picture 1>. Do not redesign the bunny and do not create a different bunny. Keep the round cream-white body, long upright ears, peach-pink scarf, cute small shark-like teeth, dark round eyes, blush cheeks, soft brown hand-drawn outline, and warm watercolor picture-book style from <Picture 1>.
+
+15-second healing fairy-tale short film, no normal spoken language. Warm dreamy forest, gentle picture-book feeling. Emotion arc: scared, wronged, surprised, comforted, safe, happy.
+
+0-3 seconds: Deep in the forest, the same evil bunny walks alone while hugging the peach-pink scarf. The bunny looks left and right and sees only unfamiliar tall trees. The long ears slowly droop, the steps become slower, and big tears start forming in the eyes. The bunny makes tiny cute sounds: "wu... a-wu..." Camera slowly pushes from a forest wide shot into a close-up of the bunny's face.
+
+3-6 seconds: The bunny crouches on the ground and sniffles. From behind a nearby tree trunk, a round fluffy squirrel peeks out and makes a small "jiu?" sound. The bunny looks up with tears still hanging on the face and softly reacts: "...oh?" The squirrel slowly runs over and gently rubs its tiny head against the bunny's arm. The bunny freezes in surprise, still teary.
+
+6-9 seconds: At the bunny's feet, three small round mushrooms suddenly pop out of the wet soil: "pu! pu-pu!" The mushrooms cannot walk, so they only lean their soft caps toward the bunny's short legs. One mushroom nudges the left side, one nudges the right side, and one gently bumps the bunny's tiny foot. The bunny looks down and whispers: "ya...?" Then the bunny starts to show a tiny smile with the cute little teeth.
+
+9-12 seconds: A raindrop lands on the bunny's nose: "di-da." The bunny looks startled: "ah?" Then light rain begins falling. The mushrooms become happy and wiggle in place: "pu-pu-pu~!" The bunny quickly hugs the head and curls into a tiny ball. At that moment, the large tree beside them slowly lowers a leafy branch like a green umbrella above the bunny. Rain slides down the leaves, but the bunny is no longer getting wet.
+
+12-15 seconds: The bunny slowly raises the head and looks at the tree sheltering them, the mushrooms leaning nearby, and the squirrel resting beside the bunny. The bunny blinks with wet shiny eyes and softly says: "oh..." Then the bunny gives a big warm smile with the same cute little teeth: "ya!" The bunny stretches out short arms and hugs the squirrel. The mushrooms wiggle happily at the bunny's feet. Camera slowly pulls back. Rain falls outside, but under the tree it feels warm and safe. Final frame: the same evil bunny, squirrel, and mushrooms nestled together under the leafy umbrella.
+
+overall_soundscape: No normal language. Only cute baby-like sounds such as "a", "wu", "oh", "en", "ya", plus forest ambience, soft footsteps, sniffles, squirrel peeking sound, mushrooms popping from soil, raindrops, leaves rustling, and gentle rain. Sounds are soft, cute, and healing.
+
+non_diegetic_music: Very gentle warm fairy-tale background music with soft xylophone, light strings, and cozy ambience. The music starts lonely and timid, becomes tender when the squirrel and mushrooms appear, turns slightly magical when the tree shelters the bunny, and ends warm and happy.

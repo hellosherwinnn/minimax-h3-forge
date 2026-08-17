@@ -1,0 +1,5 @@
+integrated_multimodal_description: <Picture 1> is the exact character reference. Generate the same bunny from <Picture 1>, keeping its round cream-white body, long upright ears, peach-pink scarf, small shark-like cute teeth, dark round eyes, blush cheeks, watercolor picture-book style, and soft brown hand-drawn outline. Do not redesign the character. Do not create a different bunny. The same bunny stands in a simple warm forest scene, blinks once, raises one tiny paw, and smiles with the same cute little teeth.
+
+overall_soundscape: Very soft forest ambience with tiny cute sounds only.
+
+non_diegetic_music: Very gentle short fairy-tale background music.
