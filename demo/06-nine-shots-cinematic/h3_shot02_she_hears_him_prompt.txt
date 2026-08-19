@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is the male lead from <Picture 1>: a young man with long black hair, an ornate gold hair crown, a white-and-light-blue xianxia robe, handsome refined features, a tall slender build, a cool restrained temperament. He is quiet and distant with others, but clearly softens toward <Subject 2>, never exaggeratedly smiling.
+<Subject 2> is the female lead from <Picture 2>: a young woman with long black hair, silver-purple flower hair ornaments, a light-purple-and-white xianxia dress, soft refined features, a gentle lively temperament. She likes <Subject 1> and has been waiting for him tonight for a while; she is very happy but deliberately hides her eagerness.
+<Subject 3> is the mountain pavilion corridor at night: dark wooden pillar rows on both sides, Eastern ancient eaves overhead, stone floor, low wooden or stone railings, distant mountains, cold moonlight, deep blue night sky, light thin mist. The corridor's far end connects directly to a moonlit open viewing platform; the two are one continuous place, not two separate locations. The wind always blows from the right-back of the frame toward the front-left.
+
+summary:
+[reference generation] The target video is shot 02 of a 9-shot xianxia romance short film: a fixed close-up of <Subject 2>'s bust (85mm cinematic portrait lens feel), in the same corridor. She is looking ahead; she hears <Subject 1>'s approaching footsteps. Her body does not turn; only her eyes change first, with tiny restrained micro-expressions. The corridor structure in the blurred background stays completely stable. No dialogue.
+
+retention_analysis:
+<Subject 2> (appears in every frame): fully_preserved - her long black hair, silver-purple flower ornaments, light-purple-and-white dress, soft bright face, and restrained expressions are retained; she stays centered in frame, her body not turning, facing forward.
+<Subject 3> (appears in every frame as background): fully_preserved - the blurred but stable corridor structure remains: columns and eaves stay fixed and are not displaced, dissolved, or rebuilt by the depth of field; no background reconstruction.
+
+detailed_description:
+The video uses an Eastern xianxia film style: cold moonlight, deep blue night sky, thin mist, restrained and real. Exactly one character is fully visible: <Subject 2>. No third person, no extra face, no duplicate body, no background silhouette, no servant, no passerby, no animal, no teleporting, and no sudden appearing. No face changing, no costume changing, no bad hands, no exaggerated acting, no exaggerated smile. All visible architectural objects are persistent solid geometry: any column, wall, railing, or roof structure visible in the background must remain physically present and structurally unchanged until the end of the shot; architecture may only blur naturally because of focus, never dissolve, disappear, morph, move, or be regenerated; no clipping, no interpenetration, no geometry merging.
+The camera is a fixed bust close-up of <Subject 2>, 85mm cinematic portrait lens feel, completely still for the whole shot: no movement, no zoom, no pan, no tilt, no re-framing. The blurred corridor structure in the background stays stable, never changing.
+<Subject 2> is originally looking forward, expression natural and relaxed. She hears <Subject 1>'s footsteps gradually approaching. Her body does not turn; only her eyes change first.
+0-1 second: her expression is natural and relaxed; hearing the footsteps, her eyelashes pause extremely lightly.
+1-2 seconds: her pupils slowly move to the right side; she already knows who it is.
+2-3 seconds: the corner of her mouth unconsciously rises very slightly; then she realizes she is smiling and lightly presses her lips together.
+3-4 seconds: the smile in her eyes does not disappear; her brow is fully relaxed. She does not turn around, but she is clearly happy.
+The final frame holds her face with the soft, slightly smiling, fully relaxed expression, the blurred corridor structure unchanged behind her.
+
+overall_soundscape:
+No background music. Only night wind, the faint very light footsteps approaching, soft fabric movement, very light breathing. No dialogue. No BGM.
+
+non_diegetic_music:
+None. No score. No soundtrack. No background music. No BGM.
