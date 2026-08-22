@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is the male lead from <Picture 1>: a young man with long black hair, an ornate gold hair crown, a white-and-light-blue xianxia robe, handsome refined features, a tall slender build, a cool restrained temperament. He is quiet and distant with others, but clearly softens toward <Subject 2>, never exaggeratedly smiling.
+<Subject 2> is the female lead from <Picture 2>: a young woman with long black hair, silver-purple flower hair ornaments, a light-purple-and-white xianxia dress, soft refined features, a gentle lively temperament. She likes <Subject 1> and has been waiting for him tonight for a while; she is very happy but deliberately hides her eagerness.
+<Subject 3> is the mountain pavilion corridor at night: dark wooden pillar rows on both sides, Eastern ancient eaves overhead, stone floor, low wooden or stone railings, distant mountains, cold moonlight, deep blue night sky, light thin mist. The corridor's far end connects directly to a moonlit open viewing platform; the two are one continuous place, not two separate locations. The wind always blows from the right-back of the frame toward the front-left.
+
+summary:
+[reference generation] The target video is shot 06 of a 9-shot xianxia romance short film: a close-up of <Subject 1> from behind <Subject 2>'s shoulder, his face the visual center. He answers her question softly. Then <Subject 2> completes her turn to face the forward direction and says "跟上". The camera is fixed. Background architecture stays fixed.
+
+retention_analysis:
+<Subject 1> (appears in every frame): fully_preserved - his long black hair, gold hair crown, white-and-light-blue robe, cool handsome face, and the slightly clearer smile in his eyes are retained; his face is the visual center.
+<Subject 2> (appears at the foreground edge): partially_preserved - mostly out of the front view, only part of her shoulder and back is visible at the frame edge; she completes a gentle turn to face the forward direction, a small natural movement, not walking far in this shot.
+<Subject 3> (appears in every frame): fully_preserved - the background architecture stays fixed; pillars never decrease or disappear.
+
+detailed_description:
+The video uses an Eastern xianxia film style: cold moonlight, deep blue night sky, thin mist, restrained and real. Exactly two visible characters exist: <Subject 1> fully visible as the visual center, <Subject 2> only partly visible at the foreground edge. No third person, no extra face, no duplicate body, no background silhouette, no servant, no passerby, no animal, no teleporting, and no sudden appearing. No face changing, no costume changing, no bad hands, no exaggerated acting, no exaggerated smile. All visible architectural objects are persistent solid geometry: any column, wall, railing, or roof structure visible at the beginning must remain physically present and structurally unchanged until the end; background architecture is fixed, pillars never suddenly decrease or disappear; no clipping, no interpenetration, no geometry merging.
+The camera is a close-up of <Subject 1> from behind <Subject 2>'s shoulder, his face the visual center, fixed: no movement, no zoom, no pan, no tilt, no re-framing.
+<Subject 1> looks at <Subject 2>, the smile in his eyes a little clearer than before. He pauses about 0.3-0.5 seconds before speaking, his gaze very steady. He says softly in clear standard Mandarin, <d>[Chinese] 当真你很想见我。</d> After speaking he does not add an explanation; only a very light smile at the corner of his mouth. <Subject 2>, though mostly not in the front view, can be seen slightly lowering her head and her shoulder naturally relaxing, clearly smiling. Then she completes a gentle turn, preparing to continue forward; she only completes the turn, not walking far in this shot. She says softly, <d>[Chinese] 跟上。</d> The shot ends. The final frame holds <Subject 1>'s face with the restrained smile and the corridor structure fixed behind him.
+
+overall_soundscape:
+No background music. Only night wind, soft fabric movement, very light footsteps beginning, quiet breathing, and soft clear standard Mandarin dialogue. No BGM.
+
+non_diegetic_music:
+None. No score. No soundtrack. No background music. No BGM.
